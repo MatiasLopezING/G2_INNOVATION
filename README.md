@@ -12,7 +12,7 @@ Plataforma web para **búsqueda, compra y gestión de medicamentos** con geoloca
 
 ## Capturas
 
-Coloca **solo** estas imágenes en `docs/screenshots/` con los nombres exactos:
+Capturas de la aplicación funcionando, por rol y por flujo.
 
 1) Inicio de sesión
 
